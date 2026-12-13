@@ -2,6 +2,7 @@
 
 At most 199 characters, star-rating energy, naming the concrete
 habits: same death, hoarded potions, AFK abandonment, hitbox blame.
+Revised after a first run to end on the hitbox accusation.
 """
 
 import os
